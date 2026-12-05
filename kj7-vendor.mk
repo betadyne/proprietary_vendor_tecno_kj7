@@ -34,6 +34,10 @@ PRODUCT_COPY_FILES += \
     vendor/tecno/kj7/proprietary/vendor/app/mcRegistry/ce4550edbcb1662566b006ebcb303050.tabin:$(TARGET_COPY_OUT_VENDOR)/app/mcRegistry/ce4550edbcb1662566b006ebcb303050.tabin \
     vendor/tecno/kj7/proprietary/vendor/app/mcRegistry/df1edda8627911e980ae507b9d9a7e7d.tabin:$(TARGET_COPY_OUT_VENDOR)/app/mcRegistry/df1edda8627911e980ae507b9d9a7e7d.tabin \
     vendor/tecno/kj7/proprietary/vendor/app/mcRegistry/e97c270ea5c44c58bcd3384a2fa2539e.tabin:$(TARGET_COPY_OUT_VENDOR)/app/mcRegistry/e97c270ea5c44c58bcd3384a2fa2539e.tabin \
+    vendor/tecno/kj7/proprietary/vendor/bin/hw/android.hardware.graphics.composer@2.1-service:$(TARGET_COPY_OUT_VENDOR)/bin/hw/android.hardware.graphics.composer@2.1-service \
+    vendor/tecno/kj7/proprietary/vendor/bin/hw/android.hardware.graphics.composer@2.3-service:$(TARGET_COPY_OUT_VENDOR)/bin/hw/android.hardware.graphics.composer@2.3-service \
+    vendor/tecno/kj7/proprietary/vendor/bin/hw/android.hardware.graphics.composer@2.4-service:$(TARGET_COPY_OUT_VENDOR)/bin/hw/android.hardware.graphics.composer@2.4-service \
+    vendor/tecno/kj7/proprietary/vendor/bin/hw/android.hardware.media.omx@1.0-service:$(TARGET_COPY_OUT_VENDOR)/bin/hw/android.hardware.media.omx@1.0-service \
     vendor/tecno/kj7/proprietary/vendor/data/camera/bemakeup/.DS_Store:$(TARGET_COPY_OUT_VENDOR)/data/camera/bemakeup/.DS_Store \
     vendor/tecno/kj7/proprietary/vendor/data/camera/bemakeup/beauty_4Items/FaceMakeupV2_BrightenTeeth/content.json:$(TARGET_COPY_OUT_VENDOR)/data/camera/bemakeup/beauty_4Items/FaceMakeupV2_BrightenTeeth/content.json \
     vendor/tecno/kj7/proprietary/vendor/data/camera/bemakeup/beauty_4Items/FaceMakeupV2_BrightenTeeth/makeup.json:$(TARGET_COPY_OUT_VENDOR)/data/camera/bemakeup/beauty_4Items/FaceMakeupV2_BrightenTeeth/makeup.json \
@@ -787,7 +791,6 @@ PRODUCT_COPY_FILES += \
     vendor/tecno/kj7/proprietary/vendor/etc/factory.ini:$(TARGET_COPY_OUT_VENDOR)/etc/factory.ini \
     vendor/tecno/kj7/proprietary/vendor/etc/fstab.emmc:$(TARGET_COPY_OUT_VENDOR)/etc/fstab.emmc \
     vendor/tecno/kj7/proprietary/vendor/etc/fstab.enableswap:$(TARGET_COPY_OUT_VENDOR)/etc/fstab.enableswap \
-    vendor/tecno/kj7/proprietary/vendor/etc/fstab.mt6789:$(TARGET_COPY_OUT_VENDOR)/etc/fstab.mt6789 \
     vendor/tecno/kj7/proprietary/vendor/etc/fstb.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/fstb.cfg \
     vendor/tecno/kj7/proprietary/vendor/etc/gbe.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/gbe.cfg \
     vendor/tecno/kj7/proprietary/vendor/etc/gnss/agps_profiles_conf2.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/agps_profiles_conf2.xml \
@@ -807,10 +810,8 @@ PRODUCT_COPY_FILES += \
     vendor/tecno/kj7/proprietary/vendor/etc/handset.wav:$(TARGET_COPY_OUT_VENDOR)/etc/handset.wav \
     vendor/tecno/kj7/proprietary/vendor/etc/init.insmod.mt6789.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/init.insmod.mt6789.cfg \
     vendor/tecno/kj7/proprietary/vendor/etc/init/aee_aedv64_v2.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/aee_aedv64_v2.rc \
-    vendor/tecno/kj7/proprietary/vendor/etc/init/android.hardware.biometrics.face@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.biometrics.face@1.0-service.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/android.hardware.biometrics.fingerprint@2.1-service-mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.biometrics.fingerprint@2.1-service-mediatek.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/android.hardware.bluetooth@1.1-service-mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.bluetooth@1.1-service-mediatek.rc \
-    vendor/tecno/kj7/proprietary/vendor/etc/init/android.hardware.cas@1.2-service-lazy.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.cas@1.2-service-lazy.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/android.hardware.drm@1.4-service.widevine.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.drm@1.4-service.widevine.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/android.hardware.gnss-service.mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.gnss-service.mediatek.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/android.hardware.graphics.allocator@4.0-service-mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.graphics.allocator@4.0-service-mediatek.rc \
@@ -829,7 +830,6 @@ PRODUCT_COPY_FILES += \
     vendor/tecno/kj7/proprietary/vendor/etc/init/atcid.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/atcid.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/audiocmdservice_atci.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/audiocmdservice_atci.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/bootperf.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/bootperf.rc \
-    vendor/tecno/kj7/proprietary/vendor/etc/init/boringssl_self_test.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/boringssl_self_test.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/camerahalserver.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/camerahalserver.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/chg_sence_init.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/chg_sence_init.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/chipinfo_init.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/chipinfo_init.rc \
@@ -845,15 +845,12 @@ PRODUCT_COPY_FILES += \
     vendor/tecno/kj7/proprietary/vendor/etc/init/gsm0710muxd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/gsm0710muxd.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/hw/factory_init.connectivity.common.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/factory_init.connectivity.common.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/hw/factory_init.connectivity.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/factory_init.connectivity.rc \
-    vendor/tecno/kj7/proprietary/vendor/etc/init/hw/factory_init.project.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/factory_init.project.rc \
-    vendor/tecno/kj7/proprietary/vendor/etc/init/hw/factory_init.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/factory_init.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/hw/init.aee.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/init.aee.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/hw/init.cgroup.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/init.cgroup.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/hw/init.connectivity.common.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/init.connectivity.common.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/hw/init.connectivity.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/init.connectivity.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/hw/init.modem.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/init.modem.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/hw/init.mt6789.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/init.mt6789.rc \
-    vendor/tecno/kj7/proprietary/vendor/etc/init/hw/init.mt6789.usb.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/init.mt6789.usb.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/hw/init.mtkgki.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/init.mtkgki.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/hw/init.project.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/init.project.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/hw/init.sensor_2_0.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/init.sensor_2_0.rc \
@@ -863,7 +860,6 @@ PRODUCT_COPY_FILES += \
     vendor/tecno/kj7/proprietary/vendor/etc/init/hw/meta_init.connectivity.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/meta_init.connectivity.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/hw/meta_init.modem.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/meta_init.modem.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/hw/meta_init.project.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/meta_init.project.rc \
-    vendor/tecno/kj7/proprietary/vendor/etc/init/hw/meta_init.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/meta_init.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/hw/meta_init.vendor.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/meta_init.vendor.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/hw/multi_init.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/multi_init.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/init.arkfs.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.arkfs.rc \
@@ -911,11 +907,9 @@ PRODUCT_COPY_FILES += \
     vendor/tecno/kj7/proprietary/vendor/etc/init/init.xcap.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.xcap.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/ipsec_mon.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/ipsec_mon.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/lbs_hidl_service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/lbs_hidl_service.rc \
-    vendor/tecno/kj7/proprietary/vendor/etc/init/lights-mtk-default.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/lights-mtk-default.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/loghidlvendorservice.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/loghidlvendorservice.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/md_monitor.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/md_monitor.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/memfusion.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/memfusion.rc \
-    vendor/tecno/kj7/proprietary/vendor/etc/init/memtrack-mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/memtrack-mediatek.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/mtk_agpsd_p.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/mtk_agpsd_p.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/mtk_pkm_service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/mtk_pkm_service.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/mtklog.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/mtklog.rc \
@@ -952,11 +946,8 @@ PRODUCT_COPY_FILES += \
     vendor/tecno/kj7/proprietary/vendor/etc/init/vendor.transsion.hardware.tranfacaidl-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.transsion.hardware.tranfacaidl-service.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/vendor.transsion.performance.sched@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.transsion.performance.sched@1.0-service.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/vendor.trustonic.tee@1.1-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.trustonic.tee@1.1-service.rc \
-    vendor/tecno/kj7/proprietary/vendor/etc/init/vendor_flash_recovery.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor_flash_recovery.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/vibrator-mtk-default.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vibrator-mtk-default.rc \
-    vendor/tecno/kj7/proprietary/vendor/etc/init/vndservicemanager.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vndservicemanager.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/volte_clientapi_ua.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/volte_clientapi_ua.rc \
-    vendor/tecno/kj7/proprietary/vendor/etc/init/wlan_assistant.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/wlan_assistant.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/ipsec/ipsec.conf:$(TARGET_COPY_OUT_VENDOR)/etc/ipsec/ipsec.conf \
     vendor/tecno/kj7/proprietary/vendor/etc/ipsec/ipsec.d/cacerts/DigiCertGlobalRootCA.crt:$(TARGET_COPY_OUT_VENDOR)/etc/ipsec/ipsec.d/cacerts/DigiCertGlobalRootCA.crt \
     vendor/tecno/kj7/proprietary/vendor/etc/ipsec/ipsec.d/cacerts/DigiCertGlobalRootG2.crt:$(TARGET_COPY_OUT_VENDOR)/etc/ipsec/ipsec.d/cacerts/DigiCertGlobalRootG2.crt \
@@ -1022,10 +1013,6 @@ PRODUCT_COPY_FILES += \
     vendor/tecno/kj7/proprietary/vendor/etc/performance/whitelist_6g_ram.json:$(TARGET_COPY_OUT_VENDOR)/etc/performance/whitelist_6g_ram.json \
     vendor/tecno/kj7/proprietary/vendor/etc/performance/whitelist_8g_ram.json:$(TARGET_COPY_OUT_VENDOR)/etc/performance/whitelist_8g_ram.json \
     vendor/tecno/kj7/proprietary/vendor/etc/pnpmgr.db:$(TARGET_COPY_OUT_VENDOR)/etc/pnpmgr.db \
-    vendor/tecno/kj7/proprietary/vendor/etc/power_app_cfg.xml:$(TARGET_COPY_OUT_VENDOR)/etc/power_app_cfg.xml \
-    vendor/tecno/kj7/proprietary/vendor/etc/power_app_fling_cfg.xml:$(TARGET_COPY_OUT_VENDOR)/etc/power_app_fling_cfg.xml \
-    vendor/tecno/kj7/proprietary/vendor/etc/powercontable.xml:$(TARGET_COPY_OUT_VENDOR)/etc/powercontable.xml \
-    vendor/tecno/kj7/proprietary/vendor/etc/powerscntbl.xml:$(TARGET_COPY_OUT_VENDOR)/etc/powerscntbl.xml \
     vendor/tecno/kj7/proprietary/vendor/etc/predictor/predictor.json:$(TARGET_COPY_OUT_VENDOR)/etc/predictor/predictor.json \
     vendor/tecno/kj7/proprietary/vendor/etc/public.libraries.txt:$(TARGET_COPY_OUT_VENDOR)/etc/public.libraries.txt \
     vendor/tecno/kj7/proprietary/vendor/etc/qt.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/qt.cfg \
@@ -1325,6 +1312,8 @@ PRODUCT_COPY_FILES += \
     vendor/tecno/kj7/proprietary/vendor/firmware/txpowerctrl.cfg:$(TARGET_COPY_OUT_VENDOR)/firmware/txpowerctrl.cfg \
     vendor/tecno/kj7/proprietary/vendor/firmware/wifi.cfg:$(TARGET_COPY_OUT_VENDOR)/firmware/wifi.cfg \
     vendor/tecno/kj7/proprietary/vendor/lib/egl/egl.cfg:$(TARGET_COPY_OUT_VENDOR)/lib/egl/egl.cfg \
+    vendor/tecno/kj7/proprietary/vendor/lib/libOpenCL.so:$(TARGET_COPY_OUT_VENDOR)/lib/libOpenCL.so \
+    vendor/tecno/kj7/proprietary/vendor/lib64/libOpenCL.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libOpenCL.so \
     vendor/tecno/kj7/proprietary/vendor/res/images/lcd_test_00.png:$(TARGET_COPY_OUT_VENDOR)/res/images/lcd_test_00.png \
     vendor/tecno/kj7/proprietary/vendor/res/images/lcd_test_01.png:$(TARGET_COPY_OUT_VENDOR)/res/images/lcd_test_01.png \
     vendor/tecno/kj7/proprietary/vendor/res/images/lcd_test_02.png:$(TARGET_COPY_OUT_VENDOR)/res/images/lcd_test_02.png \
@@ -1337,77 +1326,20 @@ PRODUCT_PACKAGES += \
     AVCSecureVdecCA_510 \
     HEVCSecureVdecCA_510 \
     VP9SecureVdecCA_510 \
-    android.frameworks.cameraservice.common@2.0 \
-    android.frameworks.cameraservice.device@2.0 \
-    android.frameworks.cameraservice.device@2.1 \
-    android.frameworks.cameraservice.service@2.0 \
-    android.frameworks.cameraservice.service@2.1 \
-    android.frameworks.cameraservice.service@2.2 \
-    android.frameworks.sensorservice@1.0 \
-    android.hardware.audio.common-util \
-    android.hardware.audio.common@5.0 \
-    android.hardware.audio.common@6.0-util \
-    android.hardware.audio.common@6.0 \
-    android.hardware.audio.common@7.0-enums \
-    android.hardware.audio.common@7.0-util \
-    android.hardware.audio.common@7.0 \
-    android.hardware.audio.effect@6.0-util \
-    android.hardware.audio.effect@6.0 \
-    android.hardware.audio.effect@7.0-util \
-    android.hardware.audio.effect@7.0 \
-    android.hardware.audio@6.0 \
-    android.hardware.audio@7.0-util \
-    android.hardware.audio@7.0 \
-    android.hardware.bluetooth.audio@2.0 \
-    android.hardware.bluetooth.audio@2.1 \
-    android.hardware.bluetooth@1.0 \
-    android.hardware.boot@1.0 \
-    android.hardware.boot@1.1 \
-    android.hardware.boot@1.2 \
-    android.hardware.drm@1.0 \
-    android.hardware.drm@1.1 \
-    android.hardware.drm@1.2 \
-    android.hardware.drm@1.3 \
-    android.hardware.gatekeeper@1.0 \
-    android.hardware.health@1.0 \
-    android.hardware.health@2.0 \
-    android.hardware.health@2.1 \
-    android.hardware.media.c2@1.0 \
-    android.hardware.media.c2@1.1 \
-    android.hardware.media.c2@1.2 \
-    android.hardware.power-V1-ndk_platform \
-    android.hardware.power@1.0 \
-    android.hardware.power@1.1 \
-    android.hardware.power@1.2 \
-    android.hardware.radio@1.0 \
-    android.hardware.radio@1.1 \
-    android.hardware.sensors@1.0 \
-    android.hardware.soundtrigger@2.1 \
-    android.hardware.soundtrigger@2.2 \
-    android.hardware.soundtrigger@2.3 \
-    android.hardware.thermal@1.0 \
-    android.hardware.thermal@2.0 \
-    audio_common-aidl-cpp \
     libGLES_meow \
     libMEOW_data \
     libMEOW_gift \
     libMEOW_qt \
     libMEOW_trace \
     libGLES_mali \
-    framework-permission-aidl-cpp \
     android.hardware.bluetooth@1.1-impl-mediatek \
-    android.hardware.boot@1.0-impl-1.2-mtkimpl \
-    android.hardware.renderscript@1.0-impl \
-    android.hardware.soundtrigger@2.3-impl \
     audio.primary.mediatek \
     audio.r_submix.mediatek \
     face.default \
     gps.default \
-    gralloc.default \
     kmsetkey.trustonic \
     libMcGatekeeper \
     libSoftGatekeeper \
-    local_time.default \
     android.hardware.graphics.allocator@4.0-impl-mediatek \
     android.hardware.graphics.mapper@4.0-impl-mediatek \
     gralloc.common \
@@ -1682,7 +1614,6 @@ PRODUCT_PACKAGES += \
     libMtkOmxCore \
     libMtkSpeechEnh \
     libNoFpsActor \
-    libOpenCL \
     libSQLiteModule_VER_ALL \
     libTEECommon \
     libTranfacOverlay \
@@ -1692,20 +1623,17 @@ PRODUCT_PACKAGES += \
     libaal_key \
     libaal_mtk \
     libadpcmdec_mtk \
-    libaedv \
     libapmonitor_vendor \
     libappgamepq \
     libapu_mdw \
     libapu_mdw_batch \
     libapusys \
     libapusys_edma \
-    libarmnn \
     libarmnn_ndk.mtk.vndk \
     libasn1c_core \
     libasn1c_mapi \
     libasn1c_mdmi \
     libaudio_param_parser-vnd \
-    libaudioclient_aidl_conversion \
     libaudiocompensationfilter_vendor \
     libaudiocompensationfilterc \
     libaudiocomponentengine_vendor \
@@ -1731,7 +1659,6 @@ PRODUCT_PACKAGES += \
     libbwc \
     libcam3_transerverengine \
     libcamalgo.utility \
-    libcamera2ndk_vendor \
     libcapctrl \
     libcares_naptr \
     libcarrierconfig \
@@ -1739,8 +1666,6 @@ PRODUCT_PACKAGES += \
     libcharon-ss \
     libcmdl \
     libcmdl_ndk.mtk.vndk \
-    libcodec2_hidl@1.0 \
-    libcodec2_hidl_plugin \
     libcodec2_mtk_c2store \
     libcodec2_mtk_vdec \
     libcodec2_mtk_venc \
@@ -1749,7 +1674,6 @@ PRODUCT_PACKAGES += \
     libcodec2_soft_mtk_imaadpcmdec \
     libcodec2_soft_mtk_mp3dec \
     libcodec2_soft_mtk_msadpcmdec \
-    libcodec2_vndk \
     libcodec2_vpp_qt_plugin \
     libcodec2_vpp_rs_plugin \
     libconnfem \
@@ -1763,11 +1687,8 @@ PRODUCT_PACKAGES += \
     libdts-eagle-shared \
     libdtsdsec \
     libdynamiclog \
-    libeffects \
-    libeffectsconfig \
     libfgauge_gm30 \
     libfile_op \
-    libflatbuffers-cpp \
     libformatter \
     libfsmaudio \
     libged \
@@ -1791,7 +1712,6 @@ PRODUCT_PACKAGES += \
     libispcameraca \
     libjpeg-alpha-oal_vendor \
     libjpeg-alpha_vendor \
-    libladder \
     libminiui \
     libmml \
     libmmprofile \
@@ -1834,41 +1754,30 @@ PRODUCT_PACKAGES += \
     libnwk_opt_halwrap_vendor \
     libnxp_extamp_intf \
     liboemcrypto \
-    libpcap \
-    libperfctl_vendor \
     libpixelflinger \
     libpkm \
     libpnpmgr \
     libpower_timer \
     libpowerhal \
-    libpowerhalwrap_vendor \
     libpqframework \
-    libprotobuf-cpp-full-3.9.1 \
-    libprotobuf-cpp-lite-3.9.1 \
     libreference-ril \
     librgbwlightsensor \
     libril \
     librilutils \
     librpc \
     librt_extamp_intf \
-    libruy \
     libscltm \
-    libsensorndkbridge \
-    libshmemcompat \
-    libshmemutil \
     libsimaka \
     libsimlock \
     libsimmelock \
     libspeech_enh_lib \
     libspeechparser_vendor \
     libssl-md \
-    libstagefright_bufferpool@2.0.1 \
     libstagefrighthw \
     libstfaceunlockppl \
     libstorage_otp \
     libstrongswan \
     libsysenv \
-    libtextclassifier_hash \
     libtflite_mtk \
     libthha \
     libtlcWidevineModularDrm \
@@ -1881,7 +1790,6 @@ PRODUCT_PACKAGES += \
     libvcodecdrv_header_stub \
     libverno \
     libviagpsrpc \
-    libvibrator \
     libvow_ap_test_aa \
     libvow_ap_test_dd \
     libvow_ap_test_ha \
@@ -1889,11 +1797,7 @@ PRODUCT_PACKAGES += \
     libvow_ap_test_nn \
     libvpu5 \
     libwo \
-    libwpa_client \
     libwvhidl \
-    libclearkeycasplugin \
-    libdrmclearkeyplugin \
-    libmockdrmcryptoplugin \
     libwvdrmengine \
     meta_wifi_data \
     arm.graphics-V1-ndk_platform \
@@ -2065,10 +1969,8 @@ PRODUCT_PACKAGES += \
     s5khm6sx_mipi_raw_IdxMgr \
     s5khm6sx_mipi_raw_tuning \
     nfc_nci.st21nfc.st \
-    shared-file-region-aidl-cpp \
     libaudiopreprocessing_mtk \
     libdtsaudio \
-    libvisualizer \
     vendor.mediatek.hardware.apmonitor@2.0 \
     vendor.mediatek.hardware.apuware.utils@2.0 \
     vendor.mediatek.hardware.audio@6.1 \
@@ -2090,9 +1992,6 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.mms@1.4 \
     vendor.mediatek.hardware.mms@1.5 \
     vendor.mediatek.hardware.mms@1.6 \
-    vendor.mediatek.hardware.mtkpower@1.0 \
-    vendor.mediatek.hardware.mtkpower@1.1 \
-    vendor.mediatek.hardware.mtkpower@1.2 \
     vendor.mediatek.hardware.netdagent@1.0 \
     vendor.mediatek.hardware.neuropilot.agent@1.0 \
     vendor.mediatek.hardware.neuropilot.agent@1.1 \
@@ -2120,10 +2019,6 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.pq@2.9 \
     vendor.mediatek.hardware.videotelephony@1.0 \
     vendor.transsion.hardware.trancam.trancamserver@1.0 \
-    android.hardware.cas.native@1.0 \
-    android.hardware.cas@1.0 \
-    android.hardware.cas@1.1 \
-    android.hardware.cas@1.2 \
     libHEVCdec_sa.ca7.android \
     libMtkOmxAdpcmDec \
     libMtkOmxAlacDec \
@@ -2139,9 +2034,6 @@ PRODUCT_PACKAGES += \
     libmp4enc_xa.ca7 \
     librcs_interface \
     librcs_volte_core \
-    libstagefright_amrnb_common \
-    libstagefright_enc_common \
-    libstagefright_flacdec \
     libstagefright_soft_aacdec \
     libstagefright_soft_aacenc \
     libstagefright_soft_amrdec \
@@ -2163,17 +2055,13 @@ PRODUCT_PACKAGES += \
     libstagefright_soft_vorbisdec \
     libstagefright_soft_vpxdec \
     libstagefright_soft_vpxenc \
-    libstagefright_softomx \
-    libstagefright_softomx_plugin \
     libvcodec_utility_plat.mt6789 \
     libvolte_core_shr \
     libvolte_xdmc_shr \
-    libvorbisidec \
     libvp8dec_sa.ca7 \
     libvp8enc_sa.ca7 \
     libvp9dec_sa.ca7 \
     libvpud_vcodec \
-    libvpx \
     libvcodec_utility \
     libvcodec_utility_v3a \
     libvcodecdrv \
@@ -2183,62 +2071,6 @@ PRODUCT_PACKAGES += \
     APUWareApusysServer \
     APUWareHmpServer \
     APUWareUtilsServer \
-    android.hardware.biometrics.face@1.0 \
-    android.hardware.camera.device@1.0 \
-    android.hardware.camera.device@3.2 \
-    android.hardware.camera.device@3.3 \
-    android.hardware.camera.device@3.4 \
-    android.hardware.camera.device@3.5 \
-    android.hardware.camera.provider@2.4 \
-    android.hardware.camera.provider@2.5 \
-    android.hardware.gnss.measurement_corrections@1.0 \
-    android.hardware.gnss@1.0 \
-    android.hardware.gnss@2.0 \
-    android.hardware.graphics.composer@2.1-resources \
-    android.hardware.graphics.composer@2.1 \
-    android.hardware.graphics.composer@2.2-resources \
-    android.hardware.graphics.composer@2.2 \
-    android.hardware.graphics.composer@2.3 \
-    android.hardware.graphics.composer@2.4 \
-    android.hardware.light@2.0 \
-    android.hardware.nfc@1.0 \
-    android.hardware.nfc@1.1 \
-    android.hardware.nfc@1.2 \
-    android.hardware.power@1.3 \
-    android.hardware.radio.config@1.0 \
-    android.hardware.radio.config@1.1 \
-    android.hardware.radio.config@1.2 \
-    android.hardware.radio@1.2 \
-    android.hardware.radio@1.3 \
-    android.hardware.radio@1.4 \
-    android.hardware.radio@1.5 \
-    android.hardware.secure_element@1.0 \
-    android.hardware.secure_element@1.1 \
-    android.hardware.sensors@2.0-ScopedWakelock \
-    android.hardware.sensors@2.0 \
-    android.hardware.sensors@2.1 \
-    android.hardware.usb.gadget@1.0 \
-    android.hardware.usb.gadget@1.1 \
-    android.hardware.usb@1.0 \
-    android.hardware.usb@1.1 \
-    android.hardware.usb@1.2 \
-    android.hardware.usb@1.3 \
-    android.hardware.wifi.hostapd@1.0 \
-    android.hardware.wifi.hostapd@1.1 \
-    android.hardware.wifi.hostapd@1.2 \
-    android.hardware.wifi.hostapd@1.3 \
-    android.hardware.wifi.supplicant@1.0 \
-    android.hardware.wifi.supplicant@1.1 \
-    android.hardware.wifi.supplicant@1.2 \
-    android.hardware.wifi.supplicant@1.3 \
-    android.hardware.wifi.supplicant@1.4 \
-    android.hardware.wifi@1.0 \
-    android.hardware.wifi@1.1 \
-    android.hardware.wifi@1.2 \
-    android.hardware.wifi@1.3 \
-    android.hardware.wifi@1.4 \
-    android.hardware.wifi@1.5 \
-    android.system.wifi.keystore@1.0 \
     android.hardware.gnss-impl-mediatek \
     android.hardware.gnss@2.1-impl-mediatek \
     android.hardware.sensors@2.X-subhal-mediatek \
@@ -2274,7 +2106,6 @@ PRODUCT_PACKAGES += \
     libanc_hdr_adapter_s5khm6sx_17201842_back_g97 \
     libancbase \
     libancbase_848 \
-    libbinderdebug \
     libcam.seninfn3d \
     libcam3_tranelapsedtime \
     libcam3_tranpriorityctrl \
@@ -2289,9 +2120,7 @@ PRODUCT_PACKAGES += \
     libcamalgo.nr \
     libcamalgo.platform \
     libcamalgo.warp \
-    libchrome \
     libcomposer_ext \
-    libcppbor_external \
     libfft_vendor \
     libforkexecwrap \
     libgf_hal \
@@ -2301,13 +2130,9 @@ PRODUCT_PACKAGES += \
     libheichal \
     libhfmanager \
     libhfmanagerwrapper \
-    libhwc2on1adapter \
-    libhwc2onfbadapter \
     libhwm \
     libifcutils_mtk \
     libimagebuffer_wrapper \
-    libkeystore-engine-wifi-hidl \
-    libkeystore-wifi-hidl \
     libkmsetkey \
     libksensor \
     libminizip \
@@ -2345,10 +2170,8 @@ PRODUCT_PACKAGES += \
     libvideofilmeffect \
     libvideofilter_cl_64 \
     libvpu \
-    libwifi-hal \
     libwifitest \
     libwpfa \
-    libz_stable \
     lib3a.ae.stat \
     lib3a.af.assist \
     lib3a.af.assist.utils \
@@ -2619,13 +2442,11 @@ PRODUCT_PACKAGES += \
     vendor.trustonic.tee@1.1 \
     com.transsion.tranfacsdk \
     android.hardware.biometrics.fingerprint@2.1-service-mediatek.xml \
-    android.hardware.cas@1.2-service-lazy.xml \
     android.hardware.neuralnetworks-shim-service-mtk.xml \
     android.hardware.security.keymint-service.trustonic.xml \
     android.hardware.security.secureclock-service.trustonic.xml \
     android.hardware.security.sharedsecret-service.trustonic.xml \
     android.hardware.wifi@1.0-service.xml \
-    gnss-default.xml \
     gnss@2.1-service.xml \
     lbs_hidl_service@1.0.xml \
     manifest.xml \
@@ -2634,14 +2455,12 @@ PRODUCT_PACKAGES += \
     manifest_apuware_hmp.xml \
     manifest_apuware_utils.xml \
     manifest_cameraprovider.xml \
-    manifest_face_default.xml \
     manifest_fingerprint.xml \
     manifest_hwcomposer.xml \
     manifest_media_c2_V1_1_default.xml \
     manifest_silead.xml \
     manifest_storage.xml \
     manifest_tneengine.xml \
-    memtrack-mediatek.xml \
     tranradionet-default.xml \
     vendor.mediatek.hardware.paytrigger@1.0-service.xml \
     vendor.mediatek.hardware.tranHwInfo@1.0.xml \
@@ -2650,9 +2469,6 @@ PRODUCT_PACKAGES += \
     AgentTest \
     STFlashTool \
     TransSchedTest \
-    aee_aedv64_v2 \
-    aee_dumpstatev_v2 \
-    aeev_v2 \
     atcid \
     audiocmdservice_atci \
     autobt \
@@ -2664,11 +2480,9 @@ PRODUCT_PACKAGES += \
     ccci_rpcd \
     charon \
     chg_sence \
-    chipinfo \
     conninfra_loader \
     dconfig \
     dexecutor \
-    dmabuf_dump \
     dmc_core \
     doeapp-memtester \
     doeapp-sat \
@@ -2684,19 +2498,12 @@ PRODUCT_PACKAGES += \
     get_ufs_error \
     getgameserver \
     gsm0710muxd \
-    android.hardware.biometrics.face@1.0-service.example \
     android.hardware.biometrics.fingerprint@2.1-service-mediatek \
     android.hardware.bluetooth@1.1-service-mediatek \
-    android.hardware.cas@1.2-service-lazy \
     android.hardware.drm@1.4-service.widevine \
     android.hardware.gnss-service.mediatek \
-    android.hardware.graphics.composer@2.1-service \
-    android.hardware.graphics.composer@2.3-service \
-    android.hardware.graphics.composer@2.4-service \
     android.hardware.media.c2@1.2-mediatek \
     android.hardware.media.c2@1.2-mediatek-64b \
-    android.hardware.media.omx@1.0-service \
-    android.hardware.memtrack-service.mediatek \
     android.hardware.neuralnetworks-shim-service-mtk \
     android.hardware.nfc@1.2-service-st \
     android.hardware.secure_element@1.2-service-mediatek \
@@ -2757,7 +2564,6 @@ PRODUCT_PACKAGES += \
     pnpmgr \
     rcs_volte_stack \
     rt5512_calibration \
-    rttv_v2 \
     smartcharging \
     smartpa_nvtest \
     st_factorytests-vendor \
@@ -2784,7 +2590,6 @@ PRODUCT_PACKAGES += \
     vpud \
     wfca \
     wifi_dump \
-    wlan_assistant \
     wmt_launcher \
     wmt_loader \
     xcap
