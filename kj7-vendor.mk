@@ -34,10 +34,6 @@ PRODUCT_COPY_FILES += \
     vendor/tecno/kj7/proprietary/vendor/app/mcRegistry/ce4550edbcb1662566b006ebcb303050.tabin:$(TARGET_COPY_OUT_VENDOR)/app/mcRegistry/ce4550edbcb1662566b006ebcb303050.tabin \
     vendor/tecno/kj7/proprietary/vendor/app/mcRegistry/df1edda8627911e980ae507b9d9a7e7d.tabin:$(TARGET_COPY_OUT_VENDOR)/app/mcRegistry/df1edda8627911e980ae507b9d9a7e7d.tabin \
     vendor/tecno/kj7/proprietary/vendor/app/mcRegistry/e97c270ea5c44c58bcd3384a2fa2539e.tabin:$(TARGET_COPY_OUT_VENDOR)/app/mcRegistry/e97c270ea5c44c58bcd3384a2fa2539e.tabin \
-    vendor/tecno/kj7/proprietary/vendor/bin/hw/android.hardware.graphics.composer@2.1-service:$(TARGET_COPY_OUT_VENDOR)/bin/hw/android.hardware.graphics.composer@2.1-service \
-    vendor/tecno/kj7/proprietary/vendor/bin/hw/android.hardware.graphics.composer@2.3-service:$(TARGET_COPY_OUT_VENDOR)/bin/hw/android.hardware.graphics.composer@2.3-service \
-    vendor/tecno/kj7/proprietary/vendor/bin/hw/android.hardware.graphics.composer@2.4-service:$(TARGET_COPY_OUT_VENDOR)/bin/hw/android.hardware.graphics.composer@2.4-service \
-    vendor/tecno/kj7/proprietary/vendor/bin/hw/android.hardware.media.omx@1.0-service:$(TARGET_COPY_OUT_VENDOR)/bin/hw/android.hardware.media.omx@1.0-service \
     vendor/tecno/kj7/proprietary/vendor/data/camera/bemakeup/.DS_Store:$(TARGET_COPY_OUT_VENDOR)/data/camera/bemakeup/.DS_Store \
     vendor/tecno/kj7/proprietary/vendor/data/camera/bemakeup/beauty_4Items/FaceMakeupV2_BrightenTeeth/content.json:$(TARGET_COPY_OUT_VENDOR)/data/camera/bemakeup/beauty_4Items/FaceMakeupV2_BrightenTeeth/content.json \
     vendor/tecno/kj7/proprietary/vendor/data/camera/bemakeup/beauty_4Items/FaceMakeupV2_BrightenTeeth/makeup.json:$(TARGET_COPY_OUT_VENDOR)/data/camera/bemakeup/beauty_4Items/FaceMakeupV2_BrightenTeeth/makeup.json \
@@ -809,18 +805,12 @@ PRODUCT_COPY_FILES += \
     vendor/tecno/kj7/proprietary/vendor/etc/gnss/carrier/agps_profiles_conf2_carrier_Verizon_Wireless.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/carrier/agps_profiles_conf2_carrier_Verizon_Wireless.xml \
     vendor/tecno/kj7/proprietary/vendor/etc/handset.wav:$(TARGET_COPY_OUT_VENDOR)/etc/handset.wav \
     vendor/tecno/kj7/proprietary/vendor/etc/init.insmod.mt6789.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/init.insmod.mt6789.cfg \
-    vendor/tecno/kj7/proprietary/vendor/etc/init/aee_aedv64_v2.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/aee_aedv64_v2.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/android.hardware.biometrics.fingerprint@2.1-service-mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.biometrics.fingerprint@2.1-service-mediatek.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/android.hardware.bluetooth@1.1-service-mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.bluetooth@1.1-service-mediatek.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/android.hardware.drm@1.4-service.widevine.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.drm@1.4-service.widevine.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/android.hardware.gnss-service.mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.gnss-service.mediatek.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/android.hardware.graphics.allocator@4.0-service-mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.graphics.allocator@4.0-service-mediatek.rc \
-    vendor/tecno/kj7/proprietary/vendor/etc/init/android.hardware.graphics.composer@2.1-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.graphics.composer@2.1-service.rc \
-    vendor/tecno/kj7/proprietary/vendor/etc/init/android.hardware.graphics.composer@2.2-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.graphics.composer@2.2-service.rc \
-    vendor/tecno/kj7/proprietary/vendor/etc/init/android.hardware.graphics.composer@2.3-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.graphics.composer@2.3-service.rc \
-    vendor/tecno/kj7/proprietary/vendor/etc/init/android.hardware.graphics.composer@2.4-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.graphics.composer@2.4-service.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/android.hardware.media.c2@1.2-mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.media.c2@1.2-mediatek.rc \
-    vendor/tecno/kj7/proprietary/vendor/etc/init/android.hardware.media.omx@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.media.omx@1.0-service.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/android.hardware.neuralnetworks-shim-service-mtk.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.neuralnetworks-shim-service-mtk.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/android.hardware.nfc@1.2-service-st.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.nfc@1.2-service-st.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/android.hardware.secure_element@1.2-service-mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.secure_element@1.2-service-mediatek.rc \
@@ -832,7 +822,6 @@ PRODUCT_COPY_FILES += \
     vendor/tecno/kj7/proprietary/vendor/etc/init/bootperf.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/bootperf.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/camerahalserver.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/camerahalserver.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/chg_sence_init.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/chg_sence_init.rc \
-    vendor/tecno/kj7/proprietary/vendor/etc/init/chipinfo_init.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/chipinfo_init.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/dmc_core.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/dmc_core.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/dts.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/dts.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/eara-io-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/eara-io-service.rc \
@@ -882,7 +871,6 @@ PRODUCT_COPY_FILES += \
     vendor/tecno/kj7/proprietary/vendor/etc/init/init.otg.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.otg.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/init.pnpmgr.fpsgo.boost.gki.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.pnpmgr.fpsgo.boost.gki.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/init.pnpmgr.fre.gki.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.pnpmgr.fre.gki.rc \
-    vendor/tecno/kj7/proprietary/vendor/etc/init/init.pnpmgr.gki.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.pnpmgr.gki.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/init.pnpmgr_game_mode.gki.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.pnpmgr_game_mode.gki.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/init.pnpmgr_game_record.gki.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.pnpmgr_game_record.gki.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/init.storage_feature_cloudctl.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.storage_feature_cloudctl.rc \
@@ -936,7 +924,6 @@ PRODUCT_COPY_FILES += \
     vendor/tecno/kj7/proprietary/vendor/etc/init/vendor.mediatek.hardware.mtkpower@1.0-init.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.mediatek.hardware.mtkpower@1.0-init.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/vendor.mediatek.hardware.nvram@1.1-sevice.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.mediatek.hardware.nvram@1.1-sevice.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/vendor.mediatek.hardware.nwk_opt@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.mediatek.hardware.nwk_opt@1.0-service.rc \
-    vendor/tecno/kj7/proprietary/vendor/etc/init/vendor.mediatek.hardware.paytrigger@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.mediatek.hardware.paytrigger@1.0-service.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/vendor.mediatek.hardware.pq@2.2-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.mediatek.hardware.pq@2.2-service.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/vendor.mediatek.hardware.tranHwInfo@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.mediatek.hardware.tranHwInfo@1.0-service.rc \
     vendor/tecno/kj7/proprietary/vendor/etc/init/vendor.silead.hardware.fingerprintext@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.silead.hardware.fingerprintext@1.0-service.rc \
@@ -2462,7 +2449,6 @@ PRODUCT_PACKAGES += \
     manifest_storage.xml \
     manifest_tneengine.xml \
     tranradionet-default.xml \
-    vendor.mediatek.hardware.paytrigger@1.0-service.xml \
     vendor.mediatek.hardware.tranHwInfo@1.0.xml \
     vendor.transsion.hardware.trancam.trancamserver@1.0.xml \
     vendor.transsion.hardware.tranfacaidl-service.xml \
@@ -2561,7 +2547,6 @@ PRODUCT_PACKAGES += \
     nfcstackp-vendor \
     nvram_daemon \
     paytrigger_test \
-    pnpmgr \
     rcs_volte_stack \
     rt5512_calibration \
     smartcharging \
